@@ -262,7 +262,7 @@ export default function AccountPage() {
               <p className="font-hand text-xl font-semibold text-[var(--forest)] leading-none">
                 identity card
               </p>
-              <CardTitle className="text-3xl sm:text-4xl">
+              <CardTitle className="text-3xl break-words sm:text-4xl">
                 Welcome, {user.name}
               </CardTitle>
               <CardDescription>
@@ -668,7 +668,7 @@ export default function AccountPage() {
               )}
 
               {activity && activityPages > 1 && (
-                <div className="flex items-center justify-between gap-3 pt-3 border-t border-[var(--paper-border)]">
+                <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-[var(--paper-border)]">
                   <p className="text-xs text-[var(--pencil)]">
                     Page {activity.page} of {activityPages}
                   </p>

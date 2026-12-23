@@ -281,14 +281,14 @@ export default function AdminPage() {
       {/* Main Admin Content */}
       <main className="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-8 py-4 sm:py-6 space-y-6">
         {/* Notebook tab switches */}
-        <div className="flex flex-wrap gap-1.5 rounded-full border border-[var(--paper-border-strong)] bg-[var(--paper)] p-1.5 w-fit shadow-xs">
+        <div className="flex w-full max-w-full flex-wrap gap-1.5 rounded-full border border-[var(--paper-border-strong)] bg-[var(--paper)] p-1.5 shadow-xs sm:w-fit">
           {TABS.map(({ key, label, icon: Icon }) => (
             <button
               key={key}
               type="button"
               onClick={() => setTab(key)}
               className={cn(
-                'inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold transition-all cursor-pointer',
+                'inline-flex min-h-10 items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold transition-all cursor-pointer',
                 tab === key
                   ? 'bg-[var(--forest)] text-[#ffffff] shadow-xs'
                   : 'text-[var(--pencil)] hover:text-[var(--ink)] hover:bg-[var(--forest-tint)]'
@@ -331,7 +331,7 @@ export default function AdminPage() {
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="overflow-x-auto rounded-xl border border-[var(--paper-border)] bg-[var(--paper)]">
-                  <table className="w-full text-xs sm:text-sm">
+                  <table className="w-full min-w-[40rem] text-xs sm:text-sm">
                     <thead className="border-b border-[var(--paper-border)] bg-[var(--forest-tint-subtle)] text-[var(--pencil)]">
                       <tr>
                         <th className="text-left p-3 font-semibold uppercase tracking-wider text-[11px]">Name</th>

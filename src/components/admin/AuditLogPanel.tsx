@@ -124,7 +124,7 @@ export function AuditLogPanel({
           </div>
 
           <div className="overflow-x-auto rounded-xl border border-[var(--paper-border)] bg-[var(--paper)]">
-            <table className="w-full text-xs sm:text-sm">
+            <table className="w-full min-w-[36rem] text-xs sm:text-sm">
               <thead className="border-b border-[var(--paper-border)] bg-[var(--forest-tint-subtle)] text-[var(--pencil)]">
                 <tr>
                   <th className="text-left p-3 font-semibold uppercase tracking-wider text-[11px]">When</th>

@@ -93,13 +93,13 @@ export default function SignupPage() {
               />
             </svg>
 
-            <div className="grid grid-cols-3 gap-2 sm:gap-3">
+            <div className="grid grid-cols-3 gap-2 sm:gap-3 [&>*]:min-w-0">
               <div className="sketch-card p-3 sm:p-4 text-center transform -rotate-1 hover:rotate-0 transition-transform">
                 <span className="desk-sheet-tape-center" aria-hidden />
                 <div className="flex justify-center mb-1 text-[var(--line)]">
                   <DoodleHouse className="w-12 h-10 sm:w-14 sm:h-12" />
                 </div>
-                <strong className="block font-hand text-base sm:text-lg font-bold text-[var(--ink)] leading-tight">
+                <strong className="block break-words font-hand text-base sm:text-lg font-bold text-[var(--ink)] leading-tight">
                   Portfolio
                 </strong>
                 <span className="block text-[10px] sm:text-xs text-[var(--pencil-light)] mt-0.5">
@@ -112,7 +112,7 @@ export default function SignupPage() {
                 <div className="flex justify-center mb-1 text-[var(--line)]">
                   <DoodleBook className="w-12 h-10 sm:w-14 sm:h-12" />
                 </div>
-                <strong className="block font-hand text-base sm:text-lg font-bold text-[var(--ink)] leading-tight">
+                <strong className="block break-words font-hand text-base sm:text-lg font-bold text-[var(--ink)] leading-tight">
                   Family OS
                 </strong>
                 <span className="block text-[10px] sm:text-xs text-[var(--pencil-light)] mt-0.5">
@@ -125,7 +125,7 @@ export default function SignupPage() {
                 <div className="flex justify-center mb-1 text-[var(--line)]">
                   <DoodleWave className="w-12 h-10 sm:w-14 sm:h-12" />
                 </div>
-                <strong className="block font-hand text-base sm:text-lg font-bold text-[var(--ink)] leading-tight">
+                <strong className="block break-words font-hand text-base sm:text-lg font-bold text-[var(--ink)] leading-tight">
                   Studio
                 </strong>
                 <span className="block text-[10px] sm:text-xs text-[var(--pencil-light)] mt-0.5">

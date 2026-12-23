@@ -10,7 +10,7 @@ export function AuthLayout() {
 
   return (
     <div className="min-h-svh flex flex-col justify-between transition-colors duration-200">
-      <header className="w-full max-w-6xl mx-auto px-4 sm:px-8 py-5 sm:py-6 flex items-center justify-between gap-4">
+      <header className="w-full max-w-6xl mx-auto px-4 sm:px-8 py-5 sm:py-6 flex items-center justify-between gap-3">
         <Link
           to="/"
           className="group inline-flex items-center gap-2.5 font-hand text-2xl sm:text-3xl font-bold text-[var(--ink)] tracking-tight hover:opacity-85 transition-opacity"
@@ -28,28 +28,28 @@ export function AuthLayout() {
           {user ? (
             <Link
               to="/account"
-              className="text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
+              className="inline-flex min-h-11 items-center text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
             >
               My Account
             </Link>
           ) : pathname === '/signup' ? (
             <Link
               to={`/login${location.search}`}
-              className="text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
+              className="inline-flex min-h-11 items-center text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
             >
               Sign in
             </Link>
           ) : pathname === '/login' ? (
             <Link
               to={`/signup${location.search}`}
-              className="text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
+              className="inline-flex min-h-11 items-center text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
             >
               Make account
             </Link>
           ) : (
             <Link
               to={`/login${location.search}`}
-              className="text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
+              className="inline-flex min-h-11 items-center text-xs sm:text-sm font-medium text-[var(--pencil)] hover:text-[var(--forest)] transition-colors underline-offset-4 hover:underline"
             >
               Sign in
             </Link>
